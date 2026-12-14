@@ -1,0 +1,1 @@
+Enhance the existing customer API to add idempotency keys and structured request logging without breaking current clients.
